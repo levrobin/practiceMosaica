@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEE67D9-C272-4BDF-A963-69E54265C8BB}|CompanyMosaicaTests\\CompanyMosaicaTests.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaicatests\\lab5tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEE67D9-C272-4BDF-A963-69E54265C8BB}|CompanyMosaicaTests\\CompanyMosaicaTests.csproj|solutionrelative:companymosaicatests\\lab5tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\editwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\editwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\editwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\editwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\materialcard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\materialcard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\materialinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\materialinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\calculationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\calculationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\materialaccountingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\materialaccountingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\materialsupplierinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\materialsupplierinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\materialaccountingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\materialaccountingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\calculationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\calculationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|c:\\users\\levar\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u043F 02.01\\lab4\\companymosaica\\companymosaica\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{68B4C517-4D7F-44C5-8495-8CF1C3819F75}|CompanyMosaica\\CompanyMosaica.csproj|solutionrelative:companymosaica\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab5Tests.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaicaTests\\Lab5Tests.cs",
+              "RelativeDocumentMoniker": "CompanyMosaicaTests\\Lab5Tests.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaicaTests\\Lab5Tests.cs",
+              "RelativeToolTip": "CompanyMosaicaTests\\Lab5Tests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:51:23.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductionCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\ProductionCalculator.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\ProductionCalculator.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\ProductionCalculator.cs",
+              "RelativeToolTip": "CompanyMosaica\\ProductionCalculator.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAjwFIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:02:21.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "CompanyMosaica\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwD8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:11:51.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\App.xaml.cs",
+              "RelativeToolTip": "CompanyMosaica\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:10:41.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\EditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\EditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\EditWindow.xaml.cs",
+              "RelativeToolTip": "CompanyMosaica\\EditWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:03:24.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CompanyMosaica\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAnwA4BAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:56:45.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\EditWindow.xaml",
+              "RelativeDocumentMoniker": "CompanyMosaica\\EditWindow.xaml",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\EditWindow.xaml",
+              "RelativeToolTip": "CompanyMosaica\\EditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T15:01:30.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CompanyMosaica\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MainWindow.xaml",
+              "RelativeToolTip": "CompanyMosaica\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T09:56:46.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "CompanyMosaica\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\LoginWindow.xaml",
+              "RelativeToolTip": "CompanyMosaica\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-26T11:00:44.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MaterialCard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialCard.xaml.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\MaterialCard.xaml.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialCard.xaml.cs",
+              "RelativeToolTip": "CompanyMosaica\\MaterialCard.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:14:12.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MaterialInfo.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialInfo.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\MaterialInfo.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialInfo.cs",
+              "RelativeToolTip": "CompanyMosaica\\MaterialInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:35:38.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CalculationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\CalculationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\CalculationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\CalculationWindow.xaml.cs",
+              "RelativeToolTip": "CompanyMosaica\\CalculationWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:29:12.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MaterialAccountingWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialAccountingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\MaterialAccountingWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialAccountingWindow.xaml.cs",
+              "RelativeToolTip": "CompanyMosaica\\MaterialAccountingWindow.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:14:07.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MaterialSupplierInfo.cs",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialSupplierInfo.cs",
+              "RelativeDocumentMoniker": "CompanyMosaica\\MaterialSupplierInfo.cs",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialSupplierInfo.cs",
+              "RelativeToolTip": "CompanyMosaica\\MaterialSupplierInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:58:57.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MaterialAccountingWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialAccountingWindow.xaml",
+              "RelativeDocumentMoniker": "CompanyMosaica\\MaterialAccountingWindow.xaml",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\MaterialAccountingWindow.xaml",
+              "RelativeToolTip": "CompanyMosaica\\MaterialAccountingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-29T17:35:53.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CalculationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\CalculationWindow.xaml",
+              "RelativeDocumentMoniker": "CompanyMosaica\\CalculationWindow.xaml",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\CalculationWindow.xaml",
+              "RelativeToolTip": "CompanyMosaica\\CalculationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T10:04:41.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\App.xaml",
+              "RelativeDocumentMoniker": "CompanyMosaica\\App.xaml",
+              "ToolTip": "C:\\Users\\LevaR\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0423\u041F 02.01\\lab4\\CompanyMosaica\\CompanyMosaica\\App.xaml",
+              "RelativeToolTip": "CompanyMosaica\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-28T08:06:42.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 957,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

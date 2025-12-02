@@ -1,0 +1,364 @@
+﻿<Window x:Class="CompanyMosaica.CalculationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CompanyMosaica"
+        mc:Ignorable="d"
+        Title="Калькулятор производства" 
+        Height="700" 
+        Width="950"
+        Background="#ABCFCE"
+        ResizeMode="CanResize"
+        WindowStartupLocation="CenterScreen"
+        Icon="/images/logo.png">
+
+    <Window.Resources>
+        <Style x:Key="HeaderTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="#2c3e50"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+        </Style>
+
+        <Style x:Key="LabelStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="Foreground" Value="#34495e"/>
+            <Setter Property="Margin" Value="0,5,0,2"/>
+        </Style>
+
+        <Style x:Key="InputTextBoxStyle" TargetType="TextBox">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="Padding" Value="8,4"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#bdc3c7"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+
+        <Style x:Key="ControlButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="30"/>
+            <Setter Property="Height" Value="15"/>
+            <Setter Property="FontSize" Value="10"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Background" Value="#546F94"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Margin" Value="2,0,0,0"/>
+        </Style>
+
+        <Style x:Key="CalculateButtonStyle" TargetType="Button">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Background" Value="#546F94"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="20,10"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="CloseButtonStyle" TargetType="Button">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="Background" Value="#546F94"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style x:Key="InfoTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="0,5"/>
+            <Setter Property="Padding" Value="5"/>
+            <Setter Property="Background" Value="#FFFFFF"/>
+        </Style>
+
+        <Style x:Key="ResultTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Margin" Value="0"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="Background" Value="#FFFFFF"/>
+        </Style>
+
+        <Style x:Key="HelpTextStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="10"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="Foreground" Value="#2c3e50"/>
+            <Setter Property="Margin" Value="0"/>
+            <Setter Property="Padding" Value="8"/>
+            <Setter Property="Background" Value="#FFFFFF"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="350"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.ColumnSpan="2"
+                   Text="Калькулятор производства продукции" 
+                   Style="{StaticResource HeaderTextStyle}"
+                   FontSize="18"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,10"/>
+
+        <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,0,5,0">
+            <Border Background="White" 
+                    BorderBrush="#bdc3c7" 
+                    BorderThickness="1" 
+                    Padding="15">
+                <StackPanel>
+
+                    <TextBlock Text="Продукция" Style="{StaticResource HeaderTextStyle}"/>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="ID продукта:" 
+                                   Style="{StaticResource LabelStyle}"
+                                   Grid.Column="0"
+                                   VerticalAlignment="Center"/>
+
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="10,0,0,0">
+                            <TextBox x:Name="txtProductTypeId" 
+                                     Text="1" 
+                                     Width="60"
+                                     Style="{StaticResource InputTextBoxStyle}"
+                                     PreviewTextInput="NumberValidationTextBox"/>
+
+                            <StackPanel Orientation="Vertical" Margin="5,0,0,0">
+                                <Button x:Name="btnProductUp" 
+                                        Content="▲" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="ProductTypeId_Up_Click"/>
+                                <Button x:Name="btnProductDown" 
+                                        Content="▼" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="ProductTypeId_Down_Click"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Grid>
+
+                    <TextBlock x:Name="txtProductTypeInfo" 
+                               Style="{StaticResource InfoTextStyle}"
+                               Text="Загрузка информации о продукте..."
+                               MinHeight="40"
+                               Margin="0,5,0,0"/>
+
+                    <TextBlock Text="Материал" 
+                               Style="{StaticResource HeaderTextStyle}"
+                               Margin="0,15,0,0"/>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="ID материала:" 
+                                   Style="{StaticResource LabelStyle}"
+                                   Grid.Column="0"
+                                   VerticalAlignment="Center"/>
+
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="10,0,0,0">
+                            <TextBox x:Name="txtMaterialTypeId" 
+                                     Text="1" 
+                                     Width="60"
+                                     Style="{StaticResource InputTextBoxStyle}"
+                                     PreviewTextInput="NumberValidationTextBox"/>
+
+                            <StackPanel Orientation="Vertical" Margin="5,0,0,0">
+                                <Button x:Name="btnMaterialUp" 
+                                        Content="▲" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="MaterialTypeId_Up_Click"/>
+                                <Button x:Name="btnMaterialDown" 
+                                        Content="▼" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="MaterialTypeId_Down_Click"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Grid>
+
+                    <TextBlock x:Name="txtMaterialTypeInfo" 
+                               Style="{StaticResource InfoTextStyle}"
+                               Text="Загрузка информации о материале..."
+                               MinHeight="40"
+                               Margin="0,5,0,0"/>
+
+                    <TextBlock Text="Сырье" 
+                               Style="{StaticResource HeaderTextStyle}"
+                               Margin="0,15,0,0"/>
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="Количество сырья:" 
+                                   Style="{StaticResource LabelStyle}"
+                                   Grid.Column="0"
+                                   VerticalAlignment="Center"/>
+
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="10,0,0,0">
+                            <TextBox x:Name="txtRawMaterialAmount" 
+                                     Text="100" 
+                                     Width="80"
+                                     Style="{StaticResource InputTextBoxStyle}"
+                                     PreviewTextInput="NumberValidationTextBox"/>
+
+                            <StackPanel Orientation="Vertical" Margin="5,0,0,0">
+                                <Button x:Name="btnRawMaterialUp" 
+                                        Content="▲" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="RawMaterialAmount_Up_Click"/>
+                                <Button x:Name="btnRawMaterialDown" 
+                                        Content="▼" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="RawMaterialAmount_Down_Click"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Grid>
+
+                    <TextBlock Text="Параметры продукции" 
+                               Style="{StaticResource HeaderTextStyle}"
+                               Margin="0,15,0,0"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="Параметр 1:" 
+                                   Style="{StaticResource LabelStyle}"
+                                   Grid.Row="0" Grid.Column="0"
+                                   VerticalAlignment="Center"/>
+
+                        <StackPanel Grid.Row="0" Grid.Column="1" Orientation="Horizontal" Margin="10,0,0,0">
+                            <TextBox x:Name="txtProductParam1" 
+                                     Text="1.0" 
+                                     Width="80"
+                                     Style="{StaticResource InputTextBoxStyle}"
+                                     PreviewTextInput="DecimalValidationTextBox"/>
+
+                            <StackPanel Orientation="Vertical" Margin="5,0,0,0">
+                                <Button x:Name="btnParam1Up" 
+                                        Content="▲" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="ProductParam1_Up_Click"/>
+                                <Button x:Name="btnParam1Down" 
+                                        Content="▼" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="ProductParam1_Down_Click"/>
+                            </StackPanel>
+                        </StackPanel>
+
+                        <TextBlock Text="Параметр 2:" 
+                                   Style="{StaticResource LabelStyle}"
+                                   Grid.Row="1" Grid.Column="0"
+                                   Margin="0,10,0,0"
+                                   VerticalAlignment="Center"/>
+
+                        <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Margin="10,10,0,0">
+                            <TextBox x:Name="txtProductParam2" 
+                                     Text="1.0" 
+                                     Width="80"
+                                     Style="{StaticResource InputTextBoxStyle}"
+                                     PreviewTextInput="DecimalValidationTextBox"/>
+
+                            <StackPanel Orientation="Vertical" Margin="5,0,0,0">
+                                <Button x:Name="btnParam2Up" 
+                                        Content="▲" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="ProductParam2_Up_Click"/>
+                                <Button x:Name="btnParam2Down" 
+                                        Content="▼" 
+                                        Style="{StaticResource ControlButtonStyle}"
+                                        Click="ProductParam2_Down_Click"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Grid>
+
+                    <StackPanel Orientation="Horizontal" 
+                                HorizontalAlignment="Center" 
+                                Margin="0,20,0,10">
+                        <Button x:Name="btnCalculate" 
+                                Content="Рассчитать производство" 
+                                Style="{StaticResource CalculateButtonStyle}"
+                                Click="CalculateButton_Click"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Grid.Column="1" Margin="5,0,0,0">
+            <TextBlock Text="Результаты расчета" 
+                       Style="{StaticResource HeaderTextStyle}"/>
+
+            <Border Background="White" 
+                    BorderBrush="#bdc3c7" 
+                    BorderThickness="1" 
+                    Padding="15"
+                    Margin="0,0,0,10">
+                <TextBlock x:Name="txtResult" 
+                           Style="{StaticResource ResultTextStyle}"
+                           Text="Здесь будет результат расчета..."
+                           MinHeight="150"
+                           TextAlignment="Left"/>
+            </Border>
+
+            <TextBlock Text="Справка по расчету" 
+                       Style="{StaticResource HeaderTextStyle}"/>
+
+            <Border Background="White" 
+                    BorderBrush="#bdc3c7" 
+                    BorderThickness="1" 
+                    Padding="15"
+                    Margin="0,0,0,10">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" MaxHeight="200">
+                    <TextBlock x:Name="txtHelp" 
+                               Style="{StaticResource HelpTextStyle}"
+                               Text="Загрузка справочной информации..."/>
+                </ScrollViewer>
+            </Border>
+
+            <StackPanel Orientation="Horizontal" 
+                        HorizontalAlignment="Right">
+                <Button x:Name="btnClose" 
+                        Content="Закрыть" 
+                        Style="{StaticResource CloseButtonStyle}"
+                        Click="CloseButton_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

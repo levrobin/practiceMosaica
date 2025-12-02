@@ -1,0 +1,6 @@
+userId,EmployeeID,username,password,RoleName
+1,1,sidorov,s1234,Менеджер
+2,2,kozlova,kk1234,Мастер производства
+3,3,vasilev,vv1234,Аналитик
+4,4,petrova,pp1234,Сотрудник склада
+5,5,leo,leo1234,Администратор

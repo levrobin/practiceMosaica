@@ -1,0 +1,108 @@
+﻿<Window x:Class="CompanyMosaica.MaterialAccountingWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CompanyMosaica"
+        mc:Ignorable="d"
+        Title="Учет материалов" Height="650" Width="800">
+    <Window.Resources>
+        <Color x:Key="PrimaryColor">#546F94</Color>
+        <Color x:Key="SecondaryColor">#ABCFCE</Color>
+        <Color x:Key="BackgroundColor">#FFFFFF</Color>
+
+        <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}"/>
+        <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource SecondaryColor}"/>
+        <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BackgroundColor}"/>
+
+        <!-- для карточки материала -->
+        <Style x:Key="MaterialCardStyle" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource BackgroundBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource PrimaryBrush}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="5"/>
+            <Setter Property="Margin" Value="10,5"/>
+            <Setter Property="Padding" Value="15"/>
+        </Style>
+
+        <Style x:Key="MaterialHeaderStyle" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{StaticResource PrimaryBrush}"/>
+            <Setter Property="Margin" Value="0,0,0,8"/>
+        </Style>
+
+        <Style x:Key="MaterialTextStyle" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Foreground" Value="{StaticResource PrimaryBrush}"/>
+            <Setter Property="Margin" Value="0,3"/>
+        </Style>
+
+        <Style x:Key="BatchCostStyle" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{StaticResource PrimaryBrush}"/>
+            <Setter Property="Margin" Value="0,8,0,0"/>
+        </Style>
+
+        <Style x:Key="SeparatorStyle" TargetType="Separator">
+            <Setter Property="Background" Value="{StaticResource PrimaryBrush}"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+            <Setter Property="Height" Value="1"/>
+        </Style>
+
+        <!-- для кнопки -->
+        <Style x:Key="PrimaryButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource PrimaryBrush}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#6B8CB8"/>
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="#3A506B"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <Grid Background="{StaticResource SecondaryBrush}">
+        <Border Background="{StaticResource BackgroundBrush}" 
+                Margin="15"
+                BorderBrush="{StaticResource PrimaryBrush}"
+                BorderThickness="2">
+            <StackPanel Margin="20">
+                <TextBlock Text="Учет материалов" 
+                          FontSize="18" 
+                          FontWeight="Bold"
+                          Foreground="{StaticResource PrimaryBrush}"
+                          HorizontalAlignment="Center"
+                          FontFamily="Comic Sans MS"
+                          Margin="0,0,0,20"/>
+
+                <!-- область материалов -->
+                <ScrollViewer VerticalScrollBarVisibility="Auto" MaxHeight="450">
+                    <StackPanel Name="materialsStackPanel" Background="{StaticResource BackgroundBrush}">
+                    </StackPanel>
+                </ScrollViewer>
+
+                <Button Content="Закрыть" 
+                       Click="CloseButton_Click"
+                       Style="{StaticResource PrimaryButtonStyle}"
+                       Margin="0,15,0,0"
+                       HorizontalAlignment="Center"
+                       Width="100"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

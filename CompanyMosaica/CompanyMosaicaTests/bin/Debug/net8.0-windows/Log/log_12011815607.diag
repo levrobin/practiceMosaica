@@ -1,0 +1,16 @@
+2025-12-01T18:22:15.6175356+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.4.3+c252b64ad913ea9411fc5d17bfd5580d2d061497
+2025-12-01T18:22:15.6533215+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2025-12-01T18:22:15.6565705+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2025-12-01T18:22:15.6565847+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 18:22:15.569
+2025-12-01T18:22:15.6596453+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 3324
+2025-12-01T18:22:15.6598279+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 8.0.21
+2025-12-01T18:22:15.6599614+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.21\System.Private.CoreLib.dll
+2025-12-01T18:22:15.6599789+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2025-12-01T18:22:15.6599827+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\LevaR\OneDrive\Рабочий стол\УП 02.01\lab4\CompanyMosaica\CompanyMosaicaTests\bin\Debug\net8.0-windows\CompanyMosaicaTests.dll
+2025-12-01T18:22:15.6603720+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\LevaR\OneDrive\Рабочий стол\УП 02.01\lab4\CompanyMosaica\CompanyMosaicaTests\bin\Debug\net8.0-windows\Log --results-directory C:\Users\LevaR\OneDrive\Рабочий стол\УП 02.01\lab4\CompanyMosaica\TestResults --client-port 37637'
+2025-12-01T18:22:15.6627576+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2025-12-01T18:22:15.7149297+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2025-12-01T18:22:15.7228868+00:00 Microsoft.Testing.Platform.Configurations.JsonConfigurationSource+JsonConfigurationProvider INFORMATION Config file 'C:\Users\LevaR\OneDrive\Рабочий стол\УП 02.01\lab4\CompanyMosaica\CompanyMosaicaTests\bin\Debug\net8.0-windows\CompanyMosaicaTests.testconfig.json' not found.
+2025-12-01T18:22:15.7253828+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable:  VSTest mode: False
+2025-12-01T18:22:16.0516835+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '3.6.4' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform'
+2025-12-01T18:22:16.0820941+00:00 Microsoft.Testing.Extensions.VSTestBridge.ObjectModel.MessageLoggerAdapter WARNING Атрибут Runsettings "MaxCpuCount" не поддерживается в Microsoft.Testing.Platform и будет пропущен
